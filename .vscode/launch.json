@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Your own server",
+      "launchBrowser": true,
+      "startupObjectId": 22,
+      "request": "launch",
+      "server": "http://localhost",
+      "authentication": "Windows",
+      "serverInstance": "27x_DE",
+      "startupObjectType": "Page",
+      "enableLongRunningSqlStatements": true,
+      "breakOnError": true,
+      "dependencyPublishingOption": "Ignore",
+      "type": "al",
+      "enableSqlInformationDebugger": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "editor.codeLens": true,
+  "[al]": {
+    "editor.semanticHighlighting.enabled": true
+  },
+  "al.assemblyProbingPaths": [
+    "C:/Program Files/dotnet/shared/Microsoft.AspNetCore.App/8.0.23",
+    "C:/Program Files/dotnet/shared/Microsoft.NetCore.App/8.0.23",
+    "C:/Program Files/dotnet/shared/Microsoft.WindowsDesktop.App/8.0.23",
+    "C:/NugetCache/System.Management.7.0.0/lib/netstandard2.0",
+    "C:/NugetCache/microsoft.nav.platform.nav27x.universal.27.0.44643-0/lib/Tools",
+    "C:/NugetCache/microsoft.nav.platform.nav27x.universal.27.0.44643-0/lib/ServiceTier",
+    "C:/WINDOWS/assembly/GAC/ADODB",
+    "C:/Repos/27x/test/App/MockService/MockService",
+    "C:/Repos/27x/test/App/MockTest"
+  ],
+  "al.enableCodeAnalysis": true,
+  "al.packageCachePath": "C:/Repos/27x/run/DE/AllExtensions",
+  "editor.formatOnSave": true,
+  "al.ruleSetPath": "C:/Repos/27x/App/Rulesets/app.ruleset.json",
+  "al.enableCodeActions": true,
+  "al.codeAnalyzers": [
+    "${CodeCop}",
+    "${AppSourceCop}",
+    "${PerTenantExtensionCop}",
+    "${UICop}"
+  ],
+  "al.incrementalBuild": false
+}
